@@ -106,4 +106,4 @@ export interface CreateWorkflowInput {
   tags?: string[];
 }
 
-export interface UpdateWorkflowInput extends Partial<CreateWorkflowInput> {}
+export type UpdateWorkflowInput = Partial<CreateWorkflowInput>;
